@@ -1,0 +1,8 @@
+diskpart
+list disk
+select disk numba
+clean
+create partition primary
+active 
+format fs=nfts quick
+assign
